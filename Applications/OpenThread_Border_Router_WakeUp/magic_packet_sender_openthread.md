@@ -4,18 +4,20 @@ sort: 4
 
 # Magic Packet sender with Openthread
 
-Use the `OpenThread - SoC CLI FTD` example to send magic packet. With OpenThread, you will have to stop the Thread stack before sending the raw 802.15.4 packet.
+In this guide, we will use the `OpenThread - SoC CLI FTD` example to send magic packet. In that context, you will have to stop the Thread stack before sending the raw 802.15.4 packet.
 
 <img src="./images/ftd.png" alt="startup" width="600" class="center">
 
 # Building the OpenThread sender
 
-Follow this sequence to send raw 802.15.4 packets from a Thread FTD node: 
+Follow these steps to send raw 802.15.4 packets from a Thread FTD node: 
 
 1. Create an `OpenThread - SoC CLI FTD` project
 2. In the "Stack (FTD)" component, enable the **Link Raw Service**. This option will provide otlinkRaw API
 3. In the build configurator of the project define the **OPENTHREAD_RADIO** macro to **0**
 4. A custom CLI command, **raw-wakeup**, was added in app.c to transmit an IEEE 802.15.4 frame in raw radio mode and then bring the Thread stack back online.
+
+The modified [app.c](src/app.c) file can be found there:
 
 # Usage
 
