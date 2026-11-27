@@ -11,7 +11,7 @@ When using Silicon Labs hardware, developers have 2 options to build the RCP fir
 
 ## Modify RCP firmware
 
-In order to be woken-up on a specifc 802.15.4 packet some modificationare necessary in RCP firmware. 
+In order to be woken-up on a specifc 802.15.4 packet some modifications are necessary in RCP firmware. 
 
 1.  Modify `ncp_base_radio.cpp` located in `gecko_sdk_x.x\util\third_party\openthread\src\ncp` as following:
 
