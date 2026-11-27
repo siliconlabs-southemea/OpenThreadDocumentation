@@ -116,3 +116,5 @@ otError restartError = restart_thread_stack(aInstance);
 
 To protect the custom wakeup payload, confidentiality and authentication should be used. The packet must be encrypted before transmission and decrypted at the receiver. The encryption key and the initial or current sequence state used for replay protection must first be established between the devices over the Thread network, for example using CoAP or a UDP socket. 
 
+# Disclaimer
+This example is considered to be EXPERIMENTAL QUALITY which implies that the code provided in the repos has not been formally tested and is provided as-is. It is not suitable for production environments. In addition, this code will not be maintained and there may be no bug maintenance planned for these resources. Silicon Labs may update projects from time to time.
