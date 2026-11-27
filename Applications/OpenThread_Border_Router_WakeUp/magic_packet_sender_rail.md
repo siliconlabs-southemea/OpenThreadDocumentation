@@ -2,7 +2,7 @@
 sort: 3
 ---
 
-# Magic Packet sender
+# Magic Packet sender with Rail
 
 Use the `rail_soc_simple_trx_std` example to send magic packet. By default example sends/receives 802.15.4 frame, so you don't need to modify frame format.
 
